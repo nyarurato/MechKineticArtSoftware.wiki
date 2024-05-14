@@ -9,11 +9,16 @@
 
 
 ## 1.1 電源配線
+電源を準備します。  
+以下は24V直流電源の例です。L、Nにコンセント側、+V、-Vは制御基板側に接続する部分です。  
+![wiring4](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/0268a98a-9850-41ab-b79e-0166cf024420)  
+(from: https://docs.avalontech.jp/CNC/Electrical_Manual/PowerSupply by AvalonTech)
+
 Duet基板の端子台にVIN,GNDと書いてある箇所にそれぞれ電源の+、-を接続します。
 
 |Duet基板側|電源|備考|
 |---|---|--|
-|VIN|V+（プラス）||
+|VIN|V+（プラス）|直流11V～32Vまで|
 |GND|V-（マイナス）||
 
 ![wiring_d3_power_02](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/a9774635-4f6e-42f1-8ce7-6e45bae7c363)  
