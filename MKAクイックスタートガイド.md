@@ -7,14 +7,16 @@
 
 # 1. Duet制御基板の電源配線、動作確認
 
-
 ## 1.1 電源配線
 電源を準備します。  
 以下は24V直流電源の例です。L、Nにコンセント側、+V、-Vは制御基板側に接続する部分です。  
 ![wiring4](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/0268a98a-9850-41ab-b79e-0166cf024420)  
 (from: https://docs.avalontech.jp/CNC/Electrical_Manual/PowerSupply by AvalonTech)
 
-Duet基板の端子台にVIN,GNDと書いてある箇所にそれぞれ電源の+、-を接続します。
+Duet基板の端子台にVIN,GNDと書いてある箇所にそれぞれ電源の+、-を接続します。  
+Duet基板の端子台のネジを緩め、ケーブルを差し込みネジを締め込んでしっかり固定します。
+> [!WARNING]  
+> +、-の逆接続に注意します。
 
 |Duet基板側|電源|備考|
 |---|---|--|
@@ -27,9 +29,24 @@ Duet基板の端子台にVIN,GNDと書いてある箇所にそれぞれ電源の
 
 (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
 
+再度接続を確認し、直流電源のコンセントをつなぎ制御基板へ電源供給を試します。  
+無事電源が供給されていれば下図赤枠で囲まれた部分の各種LEDが点灯します。  
+![wiring_d3_led_02](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/18d75ed6-fdd1-4227-8c48-d6d21b1edab5)  
+(from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
+![wiring_d3_led_01](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/3af332c5-7d79-4ec0-85d8-bd6fea62dea4)  
+(from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
+
+LEDの点灯確認が終われば一度電源を切っておきましょう。
+
 参考：
 - https://docs.avalontech.jp/CNC/Electrical_Manual/PowerSupply
 - https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3
+
+## 1.2 ネットワーク設定
+Duet制御基板に付属するmicroSDを取り出し
+
+## 1.3 WEBUI動作確認
+
 
 # 2. Duet制御基板の設定
 https://bbs.avalontech.jp/t/topic/1411/3?u=nyaru
