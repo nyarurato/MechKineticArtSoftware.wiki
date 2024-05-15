@@ -48,7 +48,17 @@ LEDの点灯確認が終われば一度電源を切っておきましょう。
 - https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3
 
 ## 1.2 ネットワーク設定
-Duet制御基板に付属するmicroSDを取り出し
+configファイルをこちらからダウンロードします。
+https://bbs.avalontech.jp/t/topic/1411/3
+
+Duet制御基板に付属するmicroSDを取り出し、PCで開きsys/config.gをダウンロードしたconfigファイルで上書きします。
+
+この後にconfig.gをテキストエディタで開いて、ネットワークの設定を行います。
+
+IPアドレスの設定 M552の行を編集します。
+KASソフトでは192.168.0.56がデフォルト設定ですが、ネットワーク環境によっては動作しないことがあります。その場合はM552 P0.0.0.0 S1としてIPアドレス自動設定にします。 
+
+編集が終わったら保存し、microSDカードをDuet基板に戻します。
 
 ## 1.3 WEBUI動作確認
 
