@@ -23,16 +23,21 @@ Duet基板の端子台のネジを緩め、ケーブルを差し込みネジを�
 |VIN|V+（プラス）|直流11V～32Vまで|
 |GND|V-（マイナス）||
 
+- Duet3 MB 6HCの場合   
 ![wiring_d3_power_02](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/a9774635-4f6e-42f1-8ce7-6e45bae7c363)  
 (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
-![wiring_d3_power_01](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/a3f6c14f-452f-4eba-9cc1-b3ce1eb1e440)  
 
+- Duet3 Mini 5+の場合  
+![wiring_d3_power_01](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/a3f6c14f-452f-4eba-9cc1-b3ce1eb1e440)  
 (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
 
 再度接続を確認し、直流電源のコンセントをつなぎ制御基板へ電源供給を試します。  
 無事電源が供給されていれば下図赤枠で囲まれた部分の各種LEDが点灯します。  
+- Duet3 MB 6HCの場合   
 ![wiring_d3_led_02](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/18d75ed6-fdd1-4227-8c48-d6d21b1edab5)  
 (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
+
+- Duet3 Mini 5+の場合  
 ![wiring_d3_led_01](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/3af332c5-7d79-4ec0-85d8-bd6fea62dea4)  
 (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
 
