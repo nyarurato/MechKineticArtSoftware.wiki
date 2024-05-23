@@ -66,6 +66,7 @@ KASソフトでは192.168.0.56がデフォルト設定ですが、ネットワ�
 
 ## 1.3 WEBUI動作確認
 Duet制御基板のLAN端子にLANケーブルを挿し、ハブやルーター、PCに接続します。
+![image](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/c342d910-37b7-495f-bfee-8d03fdb68753)
 
 > [!NOTE] 
 > ネットワーク経由ではなく、USB-LANアダプタ経由やPCにLANケーブル挿す場合は別途設定が必要となります。  
