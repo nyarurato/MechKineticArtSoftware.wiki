@@ -52,11 +52,15 @@ configファイルをこちらからダウンロードします。
 https://bbs.avalontech.jp/t/topic/1411/3
 
 Duet制御基板に付属するmicroSDを取り出し、PCで開きsys/config.gをダウンロードしたconfigファイルで上書きします。
+![image](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/b47b28be-ce03-4a3e-97d8-6d21bd82fabe)
+![image](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/e214016d-4738-4f6b-b320-2a163e4e5931)
+
 
 この後にconfig.gをテキストエディタで開いて、ネットワークの設定を行います。
 
 IPアドレスの設定 M552の行を編集します。
 KASソフトでは192.168.0.56がデフォルト設定ですが、ネットワーク環境によっては動作しないことがあります。その場合はM552 P0.0.0.0 S1としてIPアドレス自動設定にします。 
+![image](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/b66b1c00-ab14-476d-b76c-e44676ed3e0b)
 
 編集が終わったら保存し、microSDカードをDuet基板に戻します。
 
