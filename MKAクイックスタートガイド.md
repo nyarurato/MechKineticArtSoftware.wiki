@@ -75,11 +75,35 @@ Duet制御基板のLAN端子にLANケーブルを挿し、ハブやルーター�
 
 
 # 2. Duet制御基板の設定
-https://bbs.avalontech.jp/t/topic/1411/3?u=nyaru
+https://bbs.avalontech.jp/t/topic/1411/3
+
+configファイルにて以下の設定が最低限必要です。
+
+- IPアドレスの設定 M552
+（KASソフトでは192.168.0.56がデフォルト設定ですが、環境によっては動作しないことがあります。その場合はM552 P0.0.0.0 S1としてIPアドレス自動設定にします。 ）
+- 軸の設定M569、M584
+- モーターの移動量関連 M92, M350
+- モーターの駆動関連 M203, M201
+- モーターの移動制限関連 M203
+- モーターの電流値関連 M906
+
+トリガーを使用する場合は以下のように設定する必要があります。
+
+- ピン定義 M950 J◯ C”io◯.in”
+- トリガー定義 M581 P◯ T◯
+リミットスイッチにてホーミングを有効化する場合はリミットスイッチの定義を行います。
+（上記configでは;にてコメントアウトされているので、行頭の;を削除します。）
+
+M574 ◯1 S1 P"!^io◯.in"
+なお、Tパラメータは2以上にしてください（T0,T1は非常停止系で既に定義されています）
+
 
 # 3. 各種配線
-https://docs.avalontech.jp/CNC/Electrical_Manual/Motor_Wiring
-https://docs.avalontech.jp/CNC/Electrical_Manual/LimitSwitch
+モーター配線について  
+https://docs.avalontech.jp/CNC/Electrical_Manual/Motor_Wiring  
+
+スイッチを使う場合の配線について  
+https://docs.avalontech.jp/CNC/Electrical_Manual/LimitSwitch  
 
 # 4. MKAソフトの設定
 
