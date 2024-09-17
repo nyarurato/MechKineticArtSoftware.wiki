@@ -21,7 +21,7 @@ Duet 基板の端子台に VIN,GND と書いてある箇所にそれぞれ電源
 Duet 基板の端子台のネジを緩め、ケーブルを差し込みネジを締め込んでしっかり固定します。
 
 > [!WARNING]  
-> +、-の逆接続に注意してください。壊れます
+> +、-の逆接続に注意してください。
 
 | Duet 基板側 | 電源           | 備考                 |
 | ----------- | -------------- | -------------------- |
@@ -104,10 +104,12 @@ M574 ◯1 S1 P"!^io◯.in"
 # 3. 各種配線
 
 モーター配線について  
-https://docs.avalontech.jp/CNC/Electrical_Manual/Motor_Wiring
+https://docs.avalontech.jp/CNC/Electrical_Manual/Motor_Wiring  
+各モーターをDuet制御基板のモーター接続口に接続します。  
 
 スイッチを使う場合の配線について  
 https://docs.avalontech.jp/CNC/Electrical_Manual/LimitSwitch
+スイッチなど入力関係は制御基板のIOピンに接続します。
 
 # 4. MKAソフトの準備
 1. [Releaseページ](https://github.com/nyarurato/MechKineticArtSoftware/releases)からソフトをダウンロードしてきます。
