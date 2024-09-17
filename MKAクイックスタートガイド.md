@@ -125,4 +125,16 @@ https://docs.avalontech.jp/CNC/Electrical_Manual/LimitSwitch
 2. Animatorパネルにて各モーターに値を入れてみて動くことを確認します。
 ![image](https://github.com/user-attachments/assets/b5a3df13-e64a-4489-adc4-fe7348857e89)
 ## 5.2 モーション作成
-
+Animatorパネルにてモーション作成を行います。
+手順としては以下の通りです。
+1. モーションとして動かしたい行き先へAnimatorパネル下の位置入力ボックスと移動ボタンを使い移動する
+![image](https://github.com/user-attachments/assets/f4d88d36-31ae-42c3-bd38-57322c6bc6bb)
+2. 位置が決まったらキーフレームをセットする
+![image](https://github.com/user-attachments/assets/53c4f10c-3384-432a-875a-7c9c97a81e18)
+なおキーフレームは以下の種類がある
+|キーフレーム|内容|
+|---|---|
+|線形移動|全てのモーターを同時に動かし、同じタイミングで移動終了するように移動する。移動速度は指定の移動速度を参照する|
+|高速移動|指定の位置に最速で移動する。全てのモーターが同じタイミングで移動終了するとは限らない。開始位置への移動などに使う。|
+|一時停止|指定された秒数停止する|
+|モーション終了|終了|
