@@ -21,7 +21,7 @@ Duet 基板の端子台に VIN,GND と書いてある箇所にそれぞれ電源
 Duet 基板の端子台のネジを緩め、ケーブルを差し込みネジを締め込んでしっかり固定します。
 
 > [!WARNING]  
-> +、-の逆接続に注意します。
+> +、-の逆接続に注意してください。壊れます
 
 | Duet 基板側 | 電源           | 備考                 |
 | ----------- | -------------- | -------------------- |
@@ -32,19 +32,11 @@ Duet 基板の端子台のネジを緩め、ケーブルを差し込みネジを
   ![wiring_d3_power_02](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/a9774635-4f6e-42f1-8ce7-6e45bae7c363)  
   (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
 
-- Duet3 Mini 5+の場合  
-  ![wiring_d3_power_01](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/a3f6c14f-452f-4eba-9cc1-b3ce1eb1e440)  
-  (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
-
 再度接続を確認し、直流電源のコンセントをつなぎ制御基板へ電源供給を試します。  
 無事電源が供給されていれば下図赤枠で囲まれた部分の各種 LED が点灯します。
 
 - Duet3 MB 6HC の場合  
   ![wiring_d3_led_02](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/18d75ed6-fdd1-4227-8c48-d6d21b1edab5)  
-  (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
-
-- Duet3 Mini 5+の場合  
-  ![wiring_d3_led_01](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/3af332c5-7d79-4ec0-85d8-bd6fea62dea4)  
   (from: https://docs.duet3d.com/en/How_to_guides/Wiring_your_Duet_3 by Duet3D)
 
 LED の点灯確認が終われば一度電源を切っておきましょう。
@@ -120,8 +112,10 @@ https://docs.avalontech.jp/CNC/Electrical_Manual/LimitSwitch
 1. [Releaseページ](https://github.com/nyarurato/MechKineticArtSoftware/releases)からソフトをダウンロードしてきます。
 2. zipファイルを解凍し、中にあるMechKineticsArtSoftware.exeを実行します。起動に少し時間がかかります。
 3. Home画面のステータス部に「接続済」と表示されていればOKです。
+![image](https://github.com/user-attachments/assets/0ab75537-a625-4a2f-875a-51eec4afd536)
 4. 制御基板のIPアドレスがデフォルト（192.168.0.56）と異なる場合は、設定パネルのIPアドレスの項目を変更し、デフォルト設定として保存します。その上でソフトを再起動してください。
-
+![image](https://github.com/user-attachments/assets/f255181c-9463-41df-b272-e7279404a04a)
+![image](https://github.com/user-attachments/assets/ced65887-1837-4af8-b749-b9b00af138ab)
 
 # 5. MKA ソフトを使ったモーションの作成
 ## 4.1 動作確認
