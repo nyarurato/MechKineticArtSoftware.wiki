@@ -119,6 +119,10 @@ https://docs.avalontech.jp/CNC/Electrical_Manual/LimitSwitch
 ![image](https://github.com/user-attachments/assets/ced65887-1837-4af8-b749-b9b00af138ab)
 
 # 5. MKA ソフトを使ったモーションの作成
-## 4.1 動作確認
+## 5.1 動作確認
 1. Controllerパネルにて各モーターの+、-を押してみて動作することを確認します。
 ![image](https://github.com/user-attachments/assets/b8677ab0-e395-450b-b723-5e6af5e28a12)
+2. Animatorパネルにて各モーターに値を入れてみて動くことを確認します。
+![image](https://github.com/user-attachments/assets/b5a3df13-e64a-4489-adc4-fe7348857e89)
+## 5.2 モーション作成
+
