@@ -55,7 +55,8 @@ Duet 制御基板に付属する microSD を取り出し、PC で開き sys/conf
 ![image](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/b47b28be-ce03-4a3e-97d8-6d21bd82fabe)
 ![image](https://github.com/nyarurato/MechKineticArtSoftware/assets/8384007/e214016d-4738-4f6b-b320-2a163e4e5931)
 
-Duet 制御基板は基本的にネットワーク経由でアクセスします。下記を参考にして使用する接続方法を
+Duet 制御基板は基本的にネットワーク経由でアクセスします。下記を参考にして使用する接続方法を決定してください。
+ただし、接続のわかりやすさの観点から現状は有線LANでの接続を推奨します。
 https://docs.avalontech.jp/CNC/How_to_guides/duet_connect_way
 
 この後に config.g をテキストエディタで開いて、ネットワークの設定を行います。
@@ -111,9 +112,9 @@ https://docs.avalontech.jp/CNC/Electrical_Manual/LimitSwitch
 # 4. MKAソフトの準備
 1. [Releaseページ](https://github.com/nyarurato/MechKineticArtSoftware/releases)からソフトをダウンロードしてきます。
 2. zipファイルを解凍し、中にあるMechKineticsArtSoftware.exeを実行します。起動に少し時間がかかります。
-3. Home画面のステータス部に「接続済」と表示されていればOKです。
+3. Home画面のステータス部に「接続済」と表示されていればOKです。  
 ![image](https://github.com/user-attachments/assets/0ab75537-a625-4a2f-875a-51eec4afd536)
-4. 制御基板のIPアドレスがデフォルト（192.168.0.56）と異なる場合は、設定パネルのIPアドレスの項目を変更し、デフォルト設定として保存します。その上でソフトを再起動してください。
+4. 制御基板のIPアドレスがデフォルト（192.168.0.56）と異なる場合は、設定パネルのIPアドレスの項目を変更し、デフォルト設定として保存します。その上でソフトを再起動してください。  
 ![image](https://github.com/user-attachments/assets/f255181c-9463-41df-b272-e7279404a04a)
 ![image](https://github.com/user-attachments/assets/ced65887-1837-4af8-b749-b9b00af138ab)
 
