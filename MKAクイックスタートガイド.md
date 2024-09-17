@@ -139,3 +139,12 @@ Animatorパネルにてモーション作成を行います。
 |高速移動|指定の位置に最速で移動する。全てのモーターが同じタイミングで移動終了するとは限らない。開始位置への移動などに使う。|
 |一時停止|指定された秒数停止する|
 |モーション終了|終了|
+
+3. 1.2.を繰り返し、移動して位置を決め登録するを希望の動きに沿って実施します。
+4. 一通り登録を終えたら、キーフレームデータを保存しておきます。
+![image](https://github.com/user-attachments/assets/16215fac-cfa3-4ee9-a96e-e7c1daeaaab4)
+5. 送信先を指定し、モーションデータを制御基板へと送ります。
+![image](https://github.com/user-attachments/assets/85a46afc-e5b4-43f1-adcf-cea3d4fc9d88)
+
+6. 実際にモーションを実行してみて動きを確認します。
+![image](https://github.com/user-attachments/assets/db568cc7-bb8c-4b73-be33-c87eef59bf84)
