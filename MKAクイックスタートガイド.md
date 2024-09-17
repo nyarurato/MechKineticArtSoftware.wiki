@@ -131,7 +131,7 @@ Animatorパネルにてモーション作成を行います。
 ![image](https://github.com/user-attachments/assets/f4d88d36-31ae-42c3-bd38-57322c6bc6bb)
 2. 位置が決まったらキーフレームをセットする
 ![image](https://github.com/user-attachments/assets/53c4f10c-3384-432a-875a-7c9c97a81e18)
-なおキーフレームは以下の種類がある
+なおキーフレームは以下の種類があります。
 
 |キーフレーム|内容|
 |---|---|
