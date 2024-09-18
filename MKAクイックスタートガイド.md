@@ -153,5 +153,5 @@ Animatorパネルにてモーション作成を行います。
 5. 送信先を指定し、モーションデータを制御基板へと送ります。
 ![image](https://github.com/user-attachments/assets/85a46afc-e5b4-43f1-adcf-cea3d4fc9d88)
 
-6. 実際にモーションを実行してみて動きを確認します。
+6. 実際にモーションを実行してみて動きを確認します。  
 ![image](https://github.com/user-attachments/assets/db568cc7-bb8c-4b73-be33-c87eef59bf84)
